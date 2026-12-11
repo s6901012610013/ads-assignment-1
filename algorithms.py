@@ -2,6 +2,7 @@ from __future__ import annotations
 
 
 def sum_divisible_in_range(low: int, high: int, k: int) -> int:
+    #A
     if low % k == 0:
         first = low
     else:
