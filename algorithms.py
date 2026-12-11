@@ -17,6 +17,7 @@ def sum_divisible_in_range(low: int, high: int, k: int) -> int:
 
 
 def find_balance_point(weights: list[int]) -> int:
+    #B
     if not weights:
         return -1
     right_sum = sum(weights) - weights[0]
