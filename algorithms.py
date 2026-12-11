@@ -40,7 +40,6 @@ def find_balance_point(weights: list[int]) -> int:
 
 
 def has_schedule_conflict(slots: list[tuple[int, int]]) -> bool:
-    #C
     if len(slots) < 1:
         return False
     sorted_slots = sorted(slots, key=lambda slot: slot[0])
