@@ -71,8 +71,6 @@ def get_student_params(student_id: str) -> dict[str, int]:
 
 
 def snippet_complexities() -> dict[str, str]:
-    """Return a dict mapping 'snippet_1'..'snippet_5' to their tight Big-O class."""
-    # TODO (Commit 2): Replace each empty string with the tightest Big-O class
     return {
         "snippet_1": "O(n)",
         "snippet_2": "O(log n)",
@@ -91,35 +89,14 @@ def snippet_complexities() -> dict[str, str]:
 
 
 def big_o_witness() -> tuple[float, int]:
-    """Return (c, n0) proving t_O(n) = a1*n^2 + b1*n + d1 is in O(n^2).
-
-    Requirements:
-      - c > 0 and n0 >= 0 (n0 is an integer)
-      - 0 <= t_O(n) <= c * n^2 for ALL integers n >= n0
-    """
-    # TODO (Commit 2): Return a valid (c, n0) for YOUR personalized t_O(n)
     return (47, 1)
 
 
 def big_omega_witness() -> tuple[float, int]:
-    """Return (c, n0) proving t_Omega(n) = a2*n^3 - b2*n^2 is in Omega(n^3).
-
-    Requirements:
-      - c > 0 and n0 >= 0 (n0 is an integer)
-      - t_Omega(n) >= c * n^3 for ALL integers n >= n0
-    """
-    # TODO (Commit 2): Return a valid (c, n0) for YOUR personalized t_Omega(n)
     return (1, 10)
 
 
 def big_theta_witness() -> tuple[float, float, int]:
-    """Return (c1, c2, n0) proving t_Theta(n) = a3*n^2 - b3*n + d3 is in Theta(n^2).
-
-    Requirements:
-      - c1 > 0, c2 > 0, and n0 >= 0 (n0 is an integer)
-      - c2 * n^2 <= t_Theta(n) <= c1 * n^2 for ALL integers n >= n0
-    """
-    # TODO (Commit 2): Return a valid (c1, c2, n0) for YOUR personalized t_Theta(n)
     return (10, 2, 5)
 
 
